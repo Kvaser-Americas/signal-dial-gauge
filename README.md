@@ -51,41 +51,9 @@ Keep the downloaded file in its original `.tgz` format. If the download button i
 - **Persistent configuration:** Retain the selected signal and range, gradient, alarm, dial-angle, and settings-panel options.
 - **Workspace handling:** Retain the selected channel when switching workspaces and repaint the gauge when restoring or resizing the view.
 
-## Configure the gauge
-
-1. Choose a decoded channel from **Signal**.
-2. Choose a **Range** mode:
-   - **DBC range:** Use the signal’s declared limits. If those limits are unusable, such as `[0|0]`, the extension falls back to the physical raw range.
-   - **Automatic range:** Scale using the newest 500 values. Use **Reset auto scale** to clear that history.
-   - **Manual range:** Enter the minimum and maximum. The maximum must be greater than the minimum.
-3. Toggle **Blue-to-red gradient** to change the gauge coloring.
-4. Leave **Alarm** off or configure an above/below threshold.
-5. Adjust **Start angle** and **End angle** if needed. Zero degrees is at the top; positive angles move clockwise. The default is `-135°` to `135°`, a 270-degree sweep.
-6. Hide the settings panel when you want more room for the dial.
-
-## Troubleshooting
-
-**No signals available:** Confirm a DBC is loaded and its database node is connected to the appropriate CAN source.
-
-**Value is not changing:** Check that the measurement is running, the selected signal matches the incoming traffic, and the source is receiving the expected messages. A displayed value alone does not confirm that the measurement is live.
-
-**Scale is unexpected:** Check the DBC’s limits, try manual mode, or reset the automatic range history.
-
 ## Version 1.1.0
 
 The included package documentation lists improved alarm contrast with a black gauge background, plus persistent start/end angles for configurable clockwise dial sweeps, as changes in this version.
-
-## Limitations and support
-
-This is example software for self-service use. Signal values and units depend on the selected DBC and its connection to the correct traffic source. Validate your database, configuration, and results for your application. The on-screen alarm is a display feature, not a safety interlock.
-
-Where enabled, use this repository’s **Issues** tab to report problems or suggest improvements. Include your CanKing version, extension version, and steps to reproduce the problem. A response or fix is not guaranteed. Do not include confidential databases, traffic, or customer data in public reports.
-
-For general Kvaser product information, downloads, and support resources, visit [kvaser.com](https://kvaser.com). This does not imply support for this example extension.
-
-## Distribution and licensing
-
-This repository distributes a built CanKing extension package. The supplied package is marked `UNLICENSED` and does not include an open-source license or the original development source project. Public download availability does not itself grant an open-source license. No additional license permissions are granted by this README.
 
 ---
 
